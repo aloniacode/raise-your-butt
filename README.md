@@ -6,7 +6,7 @@
 
 基于 [Native Shell (nsh)](https://nsh.dev/) 的 Windows 桌面应用 — 系统托盘常驻，按设定间隔触发「系统通知 + 全屏覆盖层抖动」提醒你起身活动。
 
-v2.0.0 从 Tauri 2 + React 重写为 nsh：**单个原生进程、无 WebView2、无 Node/Rust 工具链依赖**。待机内存从实测 ~525 MB 工作集 / 8 个进程降到 ~60 MB 私有内存 / 1 个进程。
+v2.0.0 起从 Tauri 2 + React 重写为 nsh：**单个原生进程、无 WebView2、无 Node/Rust 工具链依赖**。待机内存从实测 ~525 MB 工作集 / 8 个进程降到 ~60 MB 私有内存 / 1 个进程。
 
 ## 功能
 

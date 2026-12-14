@@ -1,8 +1,8 @@
 {
   "name": "久坐提醒",
   "id": "com.raiseyourbutt.app",
-  "version": "2.0.0",
-  "build": 2,
+  "version": "2.0.1",
+  "build": 3,
   "icon": "assets/icon.png",
   "appearance": "system",
   "singleInstance": true,
