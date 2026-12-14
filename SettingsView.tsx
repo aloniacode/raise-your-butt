@@ -149,7 +149,7 @@ export default function SettingsView(props: { onClose: () => void; onTest: () =>
         {/* Theme: light / dark / system, default follows the OS */}
         <View class="flex-row items-center justify-between">
           <FieldLabel>外观</FieldLabel>
-          <Tabs class="flex-row bg-muted p-1" indicatorClass="inset-y-1 rounded-md bg-background shadow-sm">
+          <Tabs class="flex-row rounded-lg bg-muted p-1" indicatorClass="inset-y-1 rounded-md bg-background shadow-sm">
             <Tab
               selected={theme() === "light"}
               onPress={() => theme.set("light")}
