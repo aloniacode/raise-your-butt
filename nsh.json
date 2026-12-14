@@ -1,0 +1,38 @@
+{
+  "name": "久坐提醒",
+  "id": "com.raiseyourbutt.app",
+  "version": "2.0.0",
+  "build": 2,
+  "icon": "assets/icon.png",
+  "appearance": "system",
+  "singleInstance": true,
+  "theme": "theme.json",
+  "window": {
+    "title": "久坐提醒设置",
+    "defaultSize": { "width": 380, "height": 460 },
+    "defaultPosition": "center",
+    "frame": "none",
+    "transparent": true,
+    "titleBar": { "style": "hidden", "height": 40 },
+    "resizable": false,
+    "minimizable": false,
+    "maximizable": false,
+    "taskbar": false,
+    "closeOnPress": false
+  },
+  "capabilities": {
+    "fs": {
+      "read": ["${dataDir}"]
+    },
+    "process": {
+      "env": ["APPDATA"]
+    },
+    "notifications": true,
+    "application": true,
+    "windows": {
+      "kinds": ["normal", "overlay"],
+      "levels": ["normal", "aboveDock"],
+      "overlay": true
+    }
+  }
+}

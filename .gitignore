@@ -1,9 +1,9 @@
-# Dependencies
+# Dependencies (removed with the Tauri/React build; keep for tools)
 node_modules/
 
-# Build output
-dist/
-src-tauri/target/
+# nsh build output and generated types
+.nsh/
+target/
 
 # Logs
 *.log
@@ -17,10 +17,7 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 
-# Tauri
-src-tauri/gen/schemas/
-
-# Generated icon source (keep the icons/ folder)
+# Generated icon source
 app-icon.png
 
 .workbuddy/
